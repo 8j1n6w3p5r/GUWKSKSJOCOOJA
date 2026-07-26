@@ -1,7 +1,7 @@
 local Fluent, SaveManager, InterfaceManager = loadstring(game:HttpGet("https://raw.githubusercontent.com/discoart/FluentPlus/refs/heads/main/Beta.lua"))()
 
 local Window = Fluent:CreateWindow({
-    Title = "Guestly Hub [DOORS MODE HUB] V2",
+    Title = "Guestly Hub [DOORS MODE HUB] V1",
     SubTitle = "Made by Guestly",
     Search = true, -- optional and default true
     Icon = "rbxassetid://117784816158744", -- optional
@@ -38,6 +38,7 @@ local Tabs = {
     Modes = Window:AddTab({ Title = "Modes", Icon = "rbxassetid://94583995140844" }),
     PrivateModes = Window:AddTab({ Title = "Private Modes", Icon = "rbxassetid://86034162649301" }),
     Stuffs = Window:AddTab({ Title = "Stuffs", Icon = "rbxassetid://115415255329114" }),
+    ES = Window:AddTab({ Title = "Entity Spawners", Icon = "rbxassetid://79038826265585" }),
     Settings = Window:AddTab({ Title = "Settings", Icon = "rbxassetid://107234718389029" })
 }
 
@@ -53,6 +54,12 @@ Tabs.Modes:AddParagraph({
         Content = "There are modes that are currently working perfectly"
     })
     
+    Tabs.ES:AddParagraph({
+        Icon = "rbxassetid://79038826265585",
+        Title = "Entities Notifer",
+        Content = "There are entity scripts that are still working perfectly"
+    })
+    
     Fluent:Notify({
         Title = "Guestly Hub",
         Content = "Welcome to Guestly Hub",
@@ -63,6 +70,7 @@ Tabs.Modes:AddParagraph({
 local Options = Fluent.Options
 local Section = Tabs.Modes:AddSection("This is where you can pick modes âœ¨", "Bla")
 local Section2 = Tabs.PrivateModes:AddSection("Use them if you have access to them ðŸ”¥", "Bla")
+local Section2 = Tabs.ES:AddSection("This is where you can spawn entities", "Bla")
 
 Tabs.Modes:AddButton({
         Title = "Cataclysm Mode",
@@ -650,6 +658,32 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Not-Guestly/Modes/ref
                         Callback = function()
                             print("Confirmed the dialog.")
 loadstring(game:HttpGet("https://raw.githubusercontent.com/lynguyen26031993-design/-u/refs/heads/main/Glassy%20Mode"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.Modes:AddButton({
+        Title = "Hardcore Mode (Pressure Ver)",
+        Description = "Hardcore Mode will be executed when you click this button. ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Hardcore Mode",
+                Content = "Do you really want to execute this mode script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Guestly-Alt/Scripts/refs/heads/main/Pressure-Hardcore"))()
                         end
                     },
                     {
@@ -1742,6 +1776,240 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/random/
                         Callback = function()
                             print("Confirmed the dialog.")
 loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/random/refs/heads/main/viridis%20vial"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.ES:AddButton({
+        Title = "Multi Monster (Pressure Only) ",
+        Description = "This will spawn an entity called 'A-60' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Multi Monster",
+                Content = "Do you really want to execute this entity script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/Pressure-Thingies/refs/heads/main/A-60"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.ES:AddButton({
+        Title = "Angler (Pressure Only) ",
+        Description = "This will spawn an entity called 'Angler' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Angler",
+                Content = "Do you really want to execute this entity script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/Pressure-Thingies/refs/heads/main/Angler"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.ES:AddButton({
+        Title = "Blitz (Pressure Only) ",
+        Description = "This will spawn an entity called 'Blitz' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Blitz",
+                Content = "Do you really want to execute this entity script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/Pressure-Thingies/refs/heads/main/Blitz"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.ES:AddButton({
+        Title = "Chainsmoker (Pressure Only) ",
+        Description = "This will spawn an entity called 'Chainsmoker' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Chainsmoker",
+                Content = "Do you really want to execute this entity script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/Pressure-Thingies/refs/heads/main/Chainsmoker"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.ES:AddButton({
+        Title = "Froger (Pressure Only) ",
+        Description = "This will spawn an entity called 'Froger' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Froger",
+                Content = "Do you really want to execute this entity script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/Pressure-Thingies/refs/heads/main/Froger"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.ES:AddButton({
+        Title = "Harbinger (Pressure Only) ",
+        Description = "This will spawn an entity called 'Harbinger' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Harbinger",
+                Content = "Do you really want to execute this entity script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/Pressure-Thingies/refs/heads/main/Harbinger"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.ES:AddButton({
+        Title = "Pandemonium (Pressure Only) ",
+        Description = "This will spawn an entity called 'Pandemonium' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Pandemonium",
+                Content = "Do you really want to execute this entity script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/Pressure-Thingies/refs/heads/main/Pandemonium"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.ES:AddButton({
+        Title = "Pinkie (Pressure Only) ",
+        Description = "This will spawn an entity called 'Pinkie' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Pinkie",
+                Content = "Do you really want to execute this entity script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/Pressure-Thingies/refs/heads/main/Pinkie"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.ES:AddButton({
+        Title = "Squiddle (Pressure Only) ",
+        Description = "This will spawn an entity called 'Squiddle' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Squiddle",
+                Content = "Do you really want to execute this entity script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/Pressure-Thingies/refs/heads/main/Squiddle"))()
                         end
                     },
                     {
