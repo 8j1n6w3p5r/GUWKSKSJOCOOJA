@@ -1244,6 +1244,32 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/notpoiu/Scripts/main/
     })
     
     Tabs.Stuffs:AddButton({
+        Title = "Hard Mode Generator",
+        Description = "idk what to say actually",
+        Callback = function()
+            Window:Dialog({
+                Title = "Hard Mode Generator",
+                Content = "Do you really want to execute this mode script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/IdkMyNameLoll/PublicScripts/refs/heads/main/HardGenIThinkReupload"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.Stuffs:AddButton({
         Title = "Scanner (NVCS-3000)",
         Description = "This will give you an powerful item called 'Scanner' ",
         Callback = function()
