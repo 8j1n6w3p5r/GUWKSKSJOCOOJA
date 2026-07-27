@@ -1738,6 +1738,32 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/random/
     })
     
     Tabs.Stuffs:AddButton({
+        Title = "Spear",
+        Description = "This will give you an item called 'Spear' ",
+        Callback = function()
+            Window:Dialog({
+                Title = "Spear",
+                Content = "Do you really want to execute this mode script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/random/refs/heads/main/Spear%20(2).txt"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.Stuffs:AddButton({
         Title = "Glitch Jug",
         Description = "This will give you an item called 'Glitch Jug' ",
         Callback = function()
