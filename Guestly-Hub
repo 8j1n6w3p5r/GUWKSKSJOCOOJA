@@ -1400,6 +1400,32 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/cakmay227-svg/random/
     })
     
     Tabs.Stuffs:AddButton({
+        Title = "Gubby",
+        Description = "Is that a gubby?",
+        Callback = function()
+            Window:Dialog({
+                Title = "Gubby",
+                Content = "Do you really want to execute this mode script? ",
+                Buttons = {
+                    {
+                        Title = "Execute",
+                        Callback = function()
+                            print("Confirmed the dialog.")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/IdkMyNameLoll/PublicScripts/refs/heads/main/IsThatAGubbyTool"))()
+                        end
+                    },
+                    {
+                        Title = "Cancel",
+                        Callback = function()
+                            print("Cancelled the dialog.")
+                        end
+                    }
+                }
+            })
+        end
+    })
+    
+    Tabs.Stuffs:AddButton({
         Title = "Ice Ball",
         Description = "This will give you an item called 'Ice ball' ",
         Callback = function()
